@@ -206,13 +206,3 @@
 
 - [Github issue 페이지 (버그 신고, 수정 제안 등)](https://github.com/lunDreame/ha-addons/issues)
 
-
----
-![카카오톡 기부 QR코드](https://raw.githubusercontent.com/lunDreame/ha-addons/main/bestin_wallpad/images/donation_kakao.png)
-* https://qr.kakaopay.com/FWDWOBBmR 
-    
-[aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
-[amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
-[armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
-[armv7-shield]: https://img.shields.io/badge/armv7-yes-green.svg
-[i386-shield]: https://img.shields.io/badge/i386-yes-green.svg
