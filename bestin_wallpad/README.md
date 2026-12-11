@@ -201,8 +201,3 @@
 
 * 애드온 업데이트 이후에 문제가 발생한다면 /share/bestin 폴더의 파일들을 삭제 후 애드온 재시작을 시도해 보세요.
 * 위 경로에 접근하기 위해서 File editor 애드온을 사용하는 경우 (Directories First = true, Enforce Basepath = false) 구성으로 수정
-
-- [HomeAssistant 네이버 카페 (질문, 수정 제안 등)](https://cafe.naver.com/koreassistant)
-
-- [Github issue 페이지 (버그 신고, 수정 제안 등)](https://github.com/lunDreame/ha-addons/issues)
-
